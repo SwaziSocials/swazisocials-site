@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Swazi Socials à la carte packages: social media from $450 a month, a website for $750 one time, or social, ads and website for $1,250 a month."><title>À la carte packages | Swazi Socials</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#FFFDF9;--ink:#1E2433;--muted:#5A6170;--lagoon:#1F5E6E;--lagoon-ink:#00596E;--ocean:#A6D9E8;--coral:#F08A6C;--gold:#D7A752;--pink:#C9748C;--line:rgba(18,18,18,.1);--line-2:rgba(18,18,18,.22);--display:"Cormorant Garamond",Georgia,serif;--body:Inter,"Helvetica Neue",Arial,system-ui,sans-serif;--pixel:"Josefin Sans",Inter,sans-serif;--wrap:1160px;--gutter:clamp(12px,3.4vw,40px);--ease:cubic-bezier(.2,.7,.2,1);--shadow:0 30px 70px -50px rgba(30,30,40,.45)}
+*{box-sizing:border-box;min-width:0}
+html{background:#9DB7E6;scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;color:var(--ink);font:350 16px/1.6 var(--body);overflow-x:clip}
+body::after{content:"";position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:60;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+#sky{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;display:block}
+a{color:inherit}.wrap{max-width:var(--wrap);margin:auto;padding:0 var(--gutter)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.04;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(2.2rem,4.6vw,3.2rem);margin-top:12px}h2 em,h3 em{color:var(--lagoon)}h2 em.r{color:var(--pink)}
+.time,.eyebrow,.clock{font-family:var(--pixel);font-weight:400;letter-spacing:.24em;text-transform:uppercase;font-size:.68rem}
+.time{color:var(--lagoon);margin:0;display:flex;align-items:center;gap:10px}.time i{width:8px;height:8px;background:var(--gold);display:inline-block}
+.eyebrow{color:#A7773A;margin:0 0 8px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:10px;font:500 .72rem var(--body);letter-spacing:.22em;text-transform:uppercase;padding:15px 24px;border-radius:2px;border:1px solid transparent;text-decoration:none;cursor:pointer;min-height:44px;transition:background .3s,color .3s,transform .3s var(--ease)}
+.btn-solid{background:#1F3B4D;color:#fff}.btn-solid:hover{background:var(--coral);transform:translateY(-2px)}
+.btn-line{border-color:rgba(18,18,18,.3);color:#121212;background:rgba(255,255,255,.4);backdrop-filter:blur(6px)}.btn-line:hover{border-color:#121212}
+.btn svg{width:15px;height:15px}
+header.site{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,border-color .4s,color .4s;border-bottom:1px solid transparent}
+header.site.solid{background:color-mix(in srgb,var(--paper) 80%,transparent);backdrop-filter:blur(14px);border-color:var(--line)}
+header.site.night{background:rgba(11,13,14,.72);border-color:rgba(255,255,255,.08);color:#EDEBE6}
+header.site.night .btn-solid{background:#EDEBE6;color:#111}header.site.night .clock{color:var(--ocean);border-color:rgba(255,255,255,.18)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:block;line-height:0}.wordmark{display:block;height:44px;width:auto;transition:filter .4s}header.site.night .wordmark{filter:invert(1)}
+nav.main{display:flex;gap:22px;font-size:14px}nav.main a{text-decoration:none}nav.main a:hover{color:var(--lagoon)}
+.right{display:flex;align-items:center;gap:12px}.bar .btn{padding:11px 18px;font-size:.66rem}
+.clock{display:inline-flex;align-items:center;gap:8px;font-size:.62rem;letter-spacing:.18em;color:var(--lagoon-ink);border:1px solid var(--line-2);border-radius:999px;padding:7px 12px;white-space:nowrap;min-width:104px;justify-content:center}
+.clock i{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold)}.clock i[data-night="1"]{background:#EEE8D7;box-shadow:0 0 6px #EEE8D7}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:110px 0 clamp(80px,12vh,140px)}
+.hero .wrap{width:100%;position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.glow{position:absolute;left:-6%;top:-12%;width:min(760px,100%);height:124%;background:radial-gradient(at 35% 50%,color-mix(in srgb,#FFF8F2 80%,transparent),transparent 68%);filter:blur(10px);z-index:-1;pointer-events:none}
+.hero h1{font-size:clamp(3rem,7.4vw,6.2rem);max-width:12ch;margin-top:18px;color:#141414}.hero h1 em{font-style:italic;color:var(--lagoon-ink)}
+.lede{max-width:52ch;margin:20px 0 0;font-size:clamp(1rem,1.4vw,1.14rem);color:#2E3436}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.phone{justify-self:center;width:min(290px,76vw);aspect-ratio:9/18;background:#13172A;border:9px solid #1D2A36;border-radius:40px;padding:18px 12px;display:flex;flex-direction:column;box-shadow:0 40px 90px -40px rgba(30,24,70,.6);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.ph-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}.av{width:44px;height:44px;border-radius:50%;background:conic-gradient(var(--lagoon),var(--ocean),var(--gold),var(--pink),var(--lagoon));animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ph-top i{display:block;height:8px;border-radius:4px;background:#2E3A4E;margin:4px 0}
+.bio{font-size:11px;background:#1D2A36;color:var(--ocean);border-radius:8px;padding:6px 8px;margin-bottom:10px;display:flex;justify-content:space-between}.bio b{color:var(--gold);font-weight:500}
+.g{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:4px;flex:1;min-height:0}.g button{min-height:0;border-radius:4px;padding:0;border:0;overflow:hidden;cursor:pointer;background:#2E3A4E;position:relative;opacity:0;transform:scale(.6);transition:opacity .5s var(--ease),transform .5s var(--ease)}.g button.on{opacity:1;transform:none}.g button:hover{outline:2px solid var(--gold)}.g video,.g img{width:100%;height:100%;object-fit:cover;display:block}.g .pl{position:absolute;right:4px;top:4px;width:12px;height:12px;background:rgba(0,0,0,.45);clip-path:polygon(20% 10%,90% 50%,20% 90%)}
+.ph-top .ph-logo{height:20px;width:auto;filter:invert(1);opacity:.9}
+.modal{position:fixed;inset:0;z-index:80;background:rgba(11,13,14,.82);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex;animation:pop .35s var(--ease)}
+.mbox{background:var(--paper);border-radius:14px;max-width:980px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.mmedia{background:#0B0D0E;display:flex;align-items:center;justify-content:center}.mmedia video,.mmedia img{width:100%;max-height:86vh;object-fit:contain;display:block}
+.mtext{padding:24px;display:flex;flex-direction:column;gap:12px}.mtext .tagl{margin:0}.mcap{white-space:pre-line;font-size:15px;color:var(--ink);flex:1}
+.mx{align-self:flex-end;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:#fff;font-size:22px;cursor:pointer}
+@media(max-width:700px){.mbox{grid-template-columns:minmax(0,1fr)}.mmedia video,.mmedia img{max-height:56vh}}
+.panel{max-width:var(--wrap);margin:0 auto 28px;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);border-radius:10px;box-shadow:var(--shadow);padding:clamp(26px,5vw,64px);border:1px solid rgba(31,42,58,.12)}
+.sheet{padding:0 var(--gutter);margin-bottom:clamp(60px,10vh,120px)}
+.rail-wrap{position:relative;margin-top:36px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.rail{position:absolute;left:0;right:0;top:22px;height:2px;background:var(--line-2)}.rail::after{content:"";position:absolute;left:0;top:0;height:2px;width:var(--w,0%);background:var(--lagoon);transition:width .2s linear}
+.step{position:relative;padding-top:0}.dot{width:46px;height:46px;border-radius:50%;background:var(--paper);border:1px solid var(--line-2);display:grid;place-items:center;font-family:var(--pixel);font-size:.7rem;letter-spacing:.1em;color:var(--muted);transition:all .4s var(--ease);position:relative}
+.step.lit .dot{background:var(--lagoon);color:#fff;border-color:var(--lagoon);transform:scale(1.08)}
+.step h3{font-size:1.6rem;margin:14px 0 6px}.step p{margin:0;color:var(--muted);font-size:.95rem}
+.shop{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;margin-top:30px;align-items:start}
+.list{display:flex;flex-direction:column;gap:16px}
+.row{background:#fff;border:2px solid #D8B46A;border-radius:16px;box-shadow:0 10px 26px rgba(168,119,58,.12);overflow:hidden;transition:box-shadow .4s var(--ease)}.row.top{border-color:var(--lagoon)}
+.rhead{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:20px 22px}
+.tog{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:var(--paper);font:400 26px var(--display);color:var(--lagoon);cursor:pointer;transition:transform .35s var(--ease),background .3s}.row.open .tog{transform:rotate(45deg);background:var(--lagoon);color:#fff}
+.rhead h3{font-size:1.7rem}.rhead .who{margin:4px 0 0;font-size:1.1rem}
+.rp{text-align:right}.rp .price{font-size:2.2rem;margin:0}.rp .price small{display:block;font-size:13px}
+.add{margin-top:8px;padding:10px 14px;font-size:.62rem}.add.in{background:var(--lagoon)}
+.rbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}.row.open .rbody{grid-template-rows:1fr}.rbody>div{overflow:hidden}
+.rin{padding:0 22px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px;border-top:1px solid var(--line);padding-top:18px}
+.rin ul{margin:0;padding-left:18px}.rin li{margin:5px 0}
+.ex{display:grid;gap:10px}.exi{display:flex;gap:12px;align-items:center;padding:10px;border-radius:10px;background:var(--paper);border:1px solid var(--line);text-decoration:none;opacity:0;transform:translateX(12px);transition:opacity .5s var(--ease),transform .5s var(--ease)}.row.open .exi{opacity:1;transform:none}.row.open .exi:nth-child(2){transition-delay:.08s}.row.open .exi:nth-child(3){transition-delay:.16s}.row.open .exi:nth-child(4){transition-delay:.24s}
+.exi{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}.exi:hover{border-color:var(--lagoon)}.exi .sw{width:56px;height:56px;border-radius:8px;flex:none;overflow:hidden;background:#13172A}.exi.web .sw{width:96px;height:56px}.exi .sw video{width:100%;height:100%;object-fit:cover;display:block}.exi b{display:block;font-weight:500}.exi span{font-size:13px;color:var(--muted)}.tagl{font-family:var(--pixel);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--lagoon)}
+.cart{position:sticky;top:90px;background:#1F2A3A;color:#EDEBE6;border-radius:16px;padding:24px}.cart .time{color:var(--ocean)}
+.ci{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);animation:pop .4s var(--ease)}@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.ci button{background:none;border:0;color:var(--ocean);cursor:pointer;font-size:13px;min-height:32px}
+.empty{color:#9DA3AC;margin:14px 0}.tot{margin:14px 0;font-family:var(--display);font-size:1.5rem}.tot small{display:block;font:400 13px var(--body);color:#9DA3AC}
+.co{width:100%;justify-content:center;background:#D8B46A!important;color:#13172A!important}.co:disabled{opacity:.5;cursor:not-allowed}.small{font-size:12px;color:#9DA3AC;margin:10px 0 0}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+.card{background:#fff;border:2px solid #D8B46A;border-radius:22px;box-shadow:0 10px 26px rgba(168,119,58,.14);padding:28px 24px;display:flex;flex-direction:column;color:#2A2622;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px rgba(168,119,58,.22)}
+.card.top{background:#1F2A3A;color:#EDEBE6}.card h3{font-size:2rem}
+.price{font-family:var(--display);font-size:3.2rem;line-height:1;margin-top:10px}.price small{font:400 15px var(--body);color:#7A7066}.card.top .price small{color:#B9B6AE}
+.who{font-style:italic;font-family:var(--display);font-size:1.25rem;line-height:1.25;margin:12px 0 0;color:var(--lagoon)}.card.top .who{color:var(--ocean)}
+.card ul{padding-left:18px;margin:18px 0 24px;flex:1}.card li{margin:6px 0}.card .btn{justify-content:center}.card.top .btn-solid{background:#D8B46A;color:#13172A}.card.top .btn-solid:hover{background:var(--coral);color:#fff}
+.tiers .rv:nth-child(2){transition-delay:.12s}.tiers .rv:nth-child(3){transition-delay:.24s}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:center}th:first-child,td:first-child{text-align:left}th{font-family:var(--pixel);font-weight:400;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--lagoon)}td.y{color:var(--lagoon);font-weight:500}.scroll{overflow-x:auto}
+.panel.dark{background:color-mix(in srgb,#1F2A3A 94%,transparent);color:#F1EEE8}.panel.dark .time{color:var(--ocean)}.panel.dark h2 em{color:var(--gold)}.panel.dark .lede{color:#C9C5BC}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:500;font-size:17px;min-height:44px;display:flex;align-items:center;list-style:none}summary::after{content:"+";margin-left:auto;font-family:var(--display);font-size:28px;color:var(--lagoon);transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}details p{color:var(--muted);margin:4px 0 8px}
+.garden{background:#0B0D0E;color:#EDEBE6;padding:clamp(64px,9vw,110px) 0 60px;position:relative}.garden::before{content:"";position:absolute;inset:0 0 auto;height:140px;background:linear-gradient(transparent,#0B0D0E);transform:translateY(-100%);pointer-events:none}
+.garden .time{color:var(--ocean)}.quote{margin:16px 0 0;font-family:var(--display);font-style:italic;font-size:clamp(1.9rem,4.6vw,3.4rem);line-height:1.15;max-width:22ch}
+.garden .note{margin-top:40px;font-size:13px;color:#8C9193}
+.draft{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:70;background:#1F3B4D;color:#fff;font-size:12px;padding:8px 14px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+:focus-visible{outline:3px solid var(--lagoon);outline-offset:3px}
+@media(max-width:900px){nav.main{display:none}.shop{grid-template-columns:minmax(0,1fr)}.cart{position:static}.rin{grid-template-columns:minmax(0,1fr)}.hero .wrap,.tiers{grid-template-columns:minmax(0,1fr)}.rail-wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.rail{display:none}}
+@media(max-width:520px){.rhead{grid-template-columns:auto minmax(0,1fr)}.rp{grid-column:1/-1;text-align:left;display:flex;align-items:center;justify-content:space-between}.rp .add{margin:0}.clock{display:none}.rail-wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}body::after,.phone,.av{animation:none}.g div{opacity:1;transform:none}}
+</style></head><body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="#top" aria-label="Swazi Socials home"><img class="wordmark" src="logo.png" alt="Swazi Socials" width="320" height="140"></a>
+<nav class="main" aria-label="Main"><a href="/">Home</a><a href="#process">How it works</a><a href="#packages">Packages</a><a href="#questions">Questions</a></nav>
+<div class="right"><span class="clock" aria-label="Time of day on this page"><i id="clock-ic" data-night="0"></i><span id="clock">6:00 AM</span></span><a class="btn btn-solid" href="#packages">See the packages</a></div>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div class="glow" aria-hidden="true"></div>
+<div>
+<p class="time rv"><i></i>6:00 AM · Social media and websites, done for you</p>
+<h1 class="rv">Your social media, <em>handled</em> for you.</h1>
+<p class="lede rv">You keep running your business. We turn the photos and videos you already have into a full month of posts, schedule them across your platforms and keep your link in bio fresh. From $450 a month.</p>
+<div class="actions rv"><a class="btn btn-solid" href="#packages">See the packages <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+<div class="phone rv" aria-label="Phone filling up with a month of scheduled posts"><div class="ph-top"><div class="av"></div><div style="flex:1"><img class="ph-logo" src="logo.png" alt=""><i style="width:45%"></i></div></div><div class="bio"><span>Posts we made</span><b>Tap to watch</b></div><div class="g" id="g"></div></div>
+</div></section>
+
+<section class="sheet" id="process"><div class="panel">
+<p class="time rv"><i></i>9:00 AM · How it works</p>
+<h2 class="rv">Every post moves through <em>the same six steps</em></h2>
+<p class="lede rv">Nothing goes live until you have seen it. The same steps run for every brand we manage, so quality stays steady.</p>
+<div class="rail-wrap" id="timeline"><div class="rail"></div></div>
+</div></section>
+
+<section class="sheet" id="packages"><div class="panel">
+<p class="time rv"><i></i>12:00 PM · Packages</p>
+<h2 class="rv">Pick what fits <em class="r">this season</em></h2>
+<p class="lede rv">Three clear packages. Tap + to see what is inside and real examples of our work, then add to your cart. The monthly plans run month to month.</p>
+<div class="shop"><div class="list" id="tiers"></div>
+<aside class="cart rv" aria-live="polite"><p class="time"><i></i>Your cart</p><div id="items"></div><div class="tot" id="tot"></div>
+<button class="btn btn-solid co" id="co" disabled>Checkout</button><p class="small" id="conote">Secure checkout by Stripe. Link goes here once the Stripe products are set up.</p></aside></div>
+<h3 class="rv" style="font-size:2rem;margin-top:48px">Side by <em>side</em></h3>
+<div class="scroll rv"><table id="cmp"></table></div>
+<p class="lede rv" style="margin-top:22px">You are hiring Swazi Socials, led by Ashley Dawkins. Ashley or a member of her team does the day-to-day work with you.</p>
+</div></section>
+
+<section class="sheet" id="more"><div class="panel dark">
+<p class="time rv"><i></i>5:00 PM · Need more?</p>
+<h2 class="rv">Bigger plans live in <em>our retainers</em></h2>
+<p class="lede rv">Long-form video, full brand management and a dedicated professional on your account are part of our monthly retainers.</p>
+<div class="actions rv"><a class="btn btn-solid" style="background:#EDEBE6;color:#111" href="/#offers">See our retainers</a></div>
+</div></section>
+
+<section class="sheet" id="questions"><div class="panel">
+<p class="time rv"><i></i>7:00 PM · Questions</p>
+<h2 class="rv">Good <em>to know</em></h2><div id="faq" class="rv"></div>
+</div></section>
+
+<section class="garden" id="garden"><div class="wrap">
+<p class="time"><i></i>9:00 PM · Goodnight</p>
+<p class="quote">Your posts keep working while you rest.</p>
+<p class="note">Swazi Socials · swazisocials.com</p>
+</div></section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Post"><div class="mbox"><div class="mmedia" id="mm"></div><div class="mtext"><button class="mx" id="mx" aria-label="Close">×</button><p class="tagl" id="ma"></p><div class="mcap" id="mc"></div><a class="btn btn-solid" id="ml" href="#">View on Instagram</a></div></div></div>
+
+
+<script>{
+/* sky: dawn to night as you scroll, from the main site */
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cv=document.getElementById("sky"),cx=cv.getContext("2d");
+const clock=document.getElementById("clock"),clockIc=document.getElementById("clock-ic");
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,f)=>[0,1,2].map(i=>a[i]+(b[i]-a[i])*f),rgb=(c,a=1)=>`rgba(${c[0]|0},${c[1]|0},${c[2]|0},${a})`;
+const K=[[0,["#A6C4D6","#F3C8C8","#F8E2C2"],"#FFF2D0",["#B2ACC8","#8E8DB1"],["#A4CCD4","#6FA4B2"]],[0.3,["#8FC2DC","#C2E3EC","#ECF4F4"],"#FFFBEB",["#A4C6B3","#7EAB95"],["#86C5CF","#4D94A2"]],[0.6,["#9AB4CA","#F0D0A6","#F6BC85"],"#FFE4A9",["#C8A094","#A67D7D"],["#9CB4B4","#5E7A86"]],[0.82,["#44376A","#C76A7F","#ECA170"],"#FABA83",["#72507D","#4C345A"],["#8F5675","#34294F"]],[1,["#0E121E","#191D32","#272740"],"#EEE8D7",["#1E2036","#141627"],["#181C2E","#0C0E1C"]]];
+function pal(t){t=Math.max(0,Math.min(1,t));let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const A=K[i],Z=K[i+1],f=(t-A[0])/(Z[0]-A[0]);return{sky:[0,1,2].map(j=>mix(hex(A[1][j]),hex(Z[1][j]),f)),sun:mix(hex(A[2]),hex(Z[2]),f),hills:[0,1].map(j=>mix(hex(A[3][j]),hex(Z[3][j]),f)),sea:[0,1].map(j=>mix(hex(A[4][j]),hex(Z[4][j]),f))}}
+const ANCH=[["top",6],["process",9],["packages",12],["more",17],["questions",19],["garden",21]];
+function hour(){const mid=scrollY+innerHeight*.5;const pts=ANCH.map(([id,h])=>[id==="top"?innerHeight*.5:(document.getElementById(id)?.offsetTop??0),h]);if(mid<=pts[0][0])return 6;for(let i=0;i<pts.length-1;i++){const[a,ha]=pts[i],[b,hb]=pts[i+1];if(mid<=b)return ha+(hb-ha)*(mid-a)/Math.max(1,b-a)}return 21}
+function fmt(h){const hh=Math.floor(h),mm=Math.floor((h-hh)*60/5)*5,ap=hh>=12?"PM":"AM",h12=((hh+11)%12)+1;return h12+":"+String(mm).padStart(2,"0")+" "+ap}
+let W,H,DPR,ridgeA=[],ridgeB=[],last=0,t0=performance.now(),lastLabel="",stars=[];
+function build(){W=innerWidth;H=innerHeight;DPR=Math.min(1.5,devicePixelRatio||1);cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);let a=0,b=0;ridgeA=[];ridgeB=[];for(let i=0;i<=60;i++){a+=(Math.random()-.5)*.5;a*=.9;b+=(Math.random()-.5)*.4;b*=.9;const e=Math.max(0,Math.abs(i/60-.5)*2-.2)/.8;ridgeA.push((.05+a*.02)*e);ridgeB.push((.028+b*.015)*e)}stars=[];for(let i=0;i<90;i++)stars.push([Math.random(),Math.random()*.6,Math.random()*1.2+.3,Math.random()*6.3])}
+function ridge(arr,hor,col){cx.fillStyle=rgb(col);cx.beginPath();cx.moveTo(0,hor);arr.forEach((v,i)=>cx.lineTo(i/60*W,hor-v*H));cx.lineTo(W,hor);cx.closePath();cx.fill()}
+function draw(now){const t=(now-t0)/1000,h=hour(),tau=(h-6)/15,P=pal(tau),hor=H*.86;const label=fmt(h);if(label!==lastLabel){clock.textContent=label;lastLabel=label;clockIc.dataset.night=h>=19.6?"1":"0"}
+const g=cx.createLinearGradient(0,0,0,hor);g.addColorStop(0,rgb(P.sky[0]));g.addColorStop(.6,rgb(P.sky[1]));g.addColorStop(1,rgb(P.sky[2]));cx.fillStyle=g;cx.fillRect(0,0,W,hor);
+if(tau>.75){const a=Math.min(1,(tau-.75)/.2);for(const s of stars){cx.fillStyle=`rgba(240,232,214,${a*(.35+.35*Math.sin(t*1.5+s[3]))})`;cx.beginPath();cx.arc(s[0]*W,s[1]*hor,s[2],0,6.283);cx.fill()}}
+const sunT=Math.min(1,tau/.86),R=Math.min(W,H)*(W<700?.07:.06),sx=W*(.2+.7*sunT),sy=hor-Math.sin(Math.PI*sunT)*H*.55+(sunT>=1?(tau-.86)*H*2:0);
+const halo=cx.createRadialGradient(sx,sy,0,sx,sy,R*7);halo.addColorStop(0,rgb(P.sun,.55));halo.addColorStop(.25,rgb(P.sun,.22));halo.addColorStop(1,rgb(P.sun,0));cx.fillStyle=halo;cx.fillRect(0,0,W,hor);
+const core=cx.createRadialGradient(sx,sy,0,sx,sy,R);core.addColorStop(0,rgb(P.sun,1));core.addColorStop(.85,rgb(P.sun,.95));core.addColorStop(1,rgb(P.sun,0));cx.fillStyle=core;cx.beginPath();cx.arc(sx,sy,R,0,6.283);cx.fill();
+if(tau>.9){const m=(tau-.9)/.1,mx=W*.8,my=hor-m*H*.45;cx.fillStyle="rgba(233,226,210,.9)";cx.beginPath();cx.arc(mx,my,R*.7,0,6.283);cx.fill();cx.fillStyle=rgb(P.sky[0]);cx.beginPath();cx.arc(mx+R*.3,my-R*.12,R*.62,0,6.283);cx.fill()}
+ridge(ridgeA,hor,P.hills[0]);ridge(ridgeB,hor,P.hills[1]);
+const sg=cx.createLinearGradient(0,hor,0,H);sg.addColorStop(0,rgb(P.sea[0]));sg.addColorStop(1,rgb(P.sea[1]));cx.fillStyle=sg;cx.fillRect(0,hor,W,H-hor);
+if(sunT<1){for(let i=0;i<14;i++){const y=hor+3+i*((H-hor)/14),w=R*(1.6-i*.06)*(1+.15*Math.sin(t*1.3+i)),a=.35-i*.02;cx.fillStyle=rgb(P.sun,Math.max(0,a));cx.fillRect(sx-w/2+Math.sin(t+i)*3,y,w,1.4)}}}
+function loop(now){if(now-last>50){last=now;draw(now)}requestAnimationFrame(loop)}
+build();draw(performance.now());
+if(reduce)addEventListener("scroll",()=>draw(performance.now()),{passive:true});else requestAnimationFrame(loop);
+let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{build();draw(performance.now())},120)});
+
+/* content */
+const steps=[['Idea','Your month planned from your goals and your season.'],['Capture','You send the photos and videos you already have. Phone footage is perfect.'],['Create','Edits, graphics and captions made for each platform.'],['Review','Drafts come to you by email.'],['Approve','You sign off, or ask for changes, with a reply.'],['Publish','Scheduled, posted and tracked month over month.']];
+const tl=document.getElementById('timeline');tl.insertAdjacentHTML('beforeend',steps.map((s,i)=>`<div class="step rv"><div class="dot">0${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join(''));
+const PF='https://swazisocials.com/portfolio/';
+const POSTS=[{"k": "Dgr69yJhDG4", "a": "Speech O'Clock", "u": "https://www.instagram.com/reel/Dgr69yJhDG4/", "t": "How does Kito feel? 🦁 Happy, sad, scared or angry? Kito the Lion has BIG feelings, and kids name each one with the picture cards.\n\nPractice at home: make a feelings face in the mirror together and name it. \"I feel happy!\" \"I feel sad.\"\n\n🎲 Grab the FREE Speech O'Clock Game Board at the link in bio.\n▶️ More play-along videos on our YouTube channel: Speech O'Clock\n\n#socialstory #feelings #speechtherapy #preschool #speechoclock", "v": true, "l": "View on Instagram"}, {"k": "tb-brush", "a": "Tinkerberry Club", "u": "https://www.youtube.com/channel/UCjvyQDy_JWKNCw5EReN6Mgg", "t": "Biscuit and Hopsy: Brush Your Teeth. A short, playful story for little learners on YouTube.", "v": true, "l": "Watch on YouTube"}, {"k": "uo-bridge", "a": "Unsolicited Opinions", "u": "", "t": "How Bangladesh built a 6 km bridge with its own money. A \"How did they do it?\" Short.", "v": true, "l": ""}, {"k": "DguGyA-vsk6", "a": "Native Nomads", "u": "https://www.instagram.com/reel/DguGyA-vsk6/", "t": "12-hour ocean wind-down, then a dark screen 🌊\n\nPut this on, put the phone down. The screen fades to black on its own.\n\nFull 12 hours on YouTube, link in bio. Goodnight.\n\n#sleepsounds #oceansounds #winddown #432hz #nativenomads", "v": true, "l": "View on Instagram"}, {"k": "Dg858SIlkUq", "a": "Speech O'Clock", "u": "https://www.instagram.com/p/Dg858SIlkUq/", "t": "Six big buttons for the busiest moments of the day: YES, NO, MORE, STOP, GO and ALL DONE. 🟢🛑\n\nTape it to the fridge, clip it to the stroller or take it to the playground. Your child can tap, point, say or sign. Every message counts. 💛\n\n📥 Quick Core 6 Board, instant printable download, $1.99. Link in bio.\n\n#SpeechOClock #AAC #CoreWords #SpeechTherapy #CommunicationBoard", "v": false, "l": "View on Instagram"}, {"k": "tb-shadow", "a": "Tinkerberry Club", "u": "https://www.youtube.com/channel/UCjvyQDy_JWKNCw5EReN6Mgg", "t": "Milo and Nia: Where Did My Shadow Go? Story time for curious little ones on YouTube.", "v": true, "l": "Watch on YouTube"}, {"k": "po-trust", "a": "Ponya on Native Nomads", "u": "", "t": "A Ponya reel for the Native Nomads page: what a Ponya session feels like.", "v": true, "l": ""}, {"k": "uo-hotel", "a": "Unsolicited Opinions", "u": "", "t": "Hotel resort fees are a scam. An \"Unsolicited Opinion\" Short.", "v": true, "l": ""}, {"k": "DgxEGrBTdv_", "a": "Speech O'Clock", "u": "https://www.instagram.com/reel/DgxEGrBTdv_/", "t": "Five little signs for everyday moments! ✋✨\n\n💛 HELP\n💛 PLEASE\n💛 MORE\n💛 THANK YOU\n💛 ALL DONE\n\nA favorite snack, a helping hand, or the end of playtime—join Speech O’Clock and explore these signs together!\n\nSave this reel for your next sign-along and tell us which sign you’re practicing today. 👇\n\n#SpeechOClock #SignLanguageForKids #LearnToSign #EarlyCommunication #LearningThroughPlay", "v": true, "l": "View on Instagram"}, {"k": "DguGij7oowd", "a": "Native Nomads", "u": "https://www.instagram.com/reel/DguGij7oowd/", "t": "30 seconds of Jamaica, no talking 🇯🇲\n\nThe hills above Kingston, the countryside, Kingston, Negril and Kingston at sunset. Sound on, shoulders down. Save it for a calm minute.\n\nFull Jamaica sessions on YouTube, link in bio.\n\n#jamaica #kingstonjamaica #negril #slowtravel #nativenomads", "v": true, "l": "View on Instagram"}, {"k": "tb-paint", "a": "Tinkerberry Club", "u": "https://www.youtube.com/channel/UCjvyQDy_JWKNCw5EReN6Mgg", "t": "Biscuit and Hopsy: Paint Splat. A messy, happy little story on YouTube.", "v": true, "l": "Watch on YouTube"}, {"k": "DgovMA1N5Vb", "a": "Speech O'Clock", "u": "https://www.instagram.com/reel/DgovMA1N5Vb/", "t": "Brushing time, one step at a time! 🪥\n\nWater. Toothbrush. Toothpaste. Brush. Spit in the sink. Rinse. Put it away. Brushing before school and before bed keeps us healthy and strong.\n\nPractice at home: say each step out loud together while you brush.\n\nWatch the full read aloud with 10 play-along questions on our YouTube channel.\n\nStory: I Brush My Teeth, created by and available from the National Center for Pyramid Model Innovations (NCPMI). More free stories at challengingbehavior.org\n\n#socialstory #brushyourteeth #preschool #speechtherapy #readaloud", "v": true, "l": "View on Instagram"}];
+const tiers=[
+ {id:'social',n:'Social Starter',p:450,u:'a month',w:'For a small business that has the photos but not the time.',l:['24 posts a month, 6 a week','Made from your own photos and videos','Scheduled on Instagram, Facebook, TikTok and YouTube Shorts','Link in bio kept up to date','A monthly look at how your posts performed','Short form only'],
+  ex:[{p:0},{p:1},{p:2},{p:3}]},
+ {id:'web',n:'Website',p:750,u:'one time',w:'For a business that needs one clear place to send people.',l:['A new or refreshed website','Mobile friendly and easy to read','Your services, booking and contact in one place','Built around your brand colors and photos'],
+  ex:[{w:'the-healing-temple',n:'The Healing Temple',d:'New website for soul growth coaching. Live.'},{w:'speech-oclock',n:"Speech O'Clock",d:'Store for communication support materials. Live.'},{w:'sole-folks',n:'Sole Folks',d:'New store design for a Leimert Park co-op. Preview.'},{w:'buckets-academy',n:'Buckets Academy',d:'New site for an LA basketball program. Preview.'}]},
+ {id:'growth',n:'Social + Ads + Website',p:1250,u:'a month',top:1,w:'For a business ready to turn followers into buyers.',l:['36 posts a month','Ads set up and run for you (ad spend paid separately)','Your website built, then kept current','Posts and ads send people to your site, and what sells shapes your next posts','Your own direct support line with our team','Weekly progress update'],
+  ex:[{w:'native-nomads',n:'Native Nomads',d:'Website refresh. Live.'},{p:6},{w:'swazi-socials',n:'Swazi Socials',d:'Our own agency site, rebuilt. Live.'},{w:'apx',n:'APX',d:'First website for a creative production studio. Preview.'}]}];
+const exHTML=e=>{if(e.p!=null){const p=POSTS[e.p];return `<button class="exi" data-p="${e.p}"><div class="sw"><video src="p/${p.k}-t.mp4" poster="p/${p.k}.jpg" muted loop playsinline ${reduce?'':'autoplay'}></video></div><div><b>${p.a}</b><span>Tap to watch the post</span></div></button>`}
+ return `<button class="exi web" data-w="${e.w}" data-n="${e.n}" data-d="${e.d}"><div class="sw"><video src="w/${e.w}.mp4" poster="w/${e.w}.jpg" muted loop playsinline ${reduce?'':'autoplay'}></video></div><div><b>${e.n}</b><span>${e.d} Tap to see the before and after.</span></div></button>`};
+document.getElementById('tiers').innerHTML=tiers.map(t=>`<div class="row rv${t.top?' top':''}" id="r-${t.id}"><div class="rhead"><button class="tog" aria-expanded="false" aria-label="Show what is inside ${t.n}" data-t="${t.id}">+</button><div><h3>${t.n}</h3><p class="who">${t.w}</p></div><div class="rp"><div class="price">$${t.p.toLocaleString()} <small>${t.u}</small></div><button class="btn btn-solid add" data-a="${t.id}">Add to cart</button></div></div><div class="rbody"><div><div class="rin"><div><p class="tagl">What is inside</p><ul>${t.l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><p class="tagl">Examples of our work</p><div class="ex">${t.ex.map(exHTML).join('')}</div></div></div></div></div></div>`).join('');
+let cart=[];try{cart=JSON.parse(localStorage.getItem('ss-cart')||'[]').filter(id=>tiers.some(t=>t.id===id))}catch(e){}
+function renderCart(){const it=document.getElementById('items'),tot=document.getElementById('tot');
+ if(!cart.length){it.innerHTML='<p class="empty">Nothing here yet. Add a package to get started.</p>';tot.innerHTML=''}
+ else{it.innerHTML=cart.map(id=>{const t=tiers.find(x=>x.id===id);return `<div class="ci"><div>${t.n}<br><button data-r="${id}">Remove</button></div><div>$${t.p.toLocaleString()} <small>${t.u}</small></div></div>`}).join('');
+  const m=cart.map(id=>tiers.find(t=>t.id===id)).filter(t=>t.u==='a month').reduce((a,t)=>a+t.p,0),o=cart.map(id=>tiers.find(t=>t.id===id)).filter(t=>t.u==='one time').reduce((a,t)=>a+t.p,0);
+  tot.innerHTML=(m?`$${m.toLocaleString()} <small>a month</small>`:'')+(o?`$${o.toLocaleString()} <small>one time</small>`:'')}
+ document.getElementById('co').disabled=!cart.length;
+ document.querySelectorAll('.add').forEach(b=>{const on=cart.includes(b.dataset.a);b.classList.toggle('in',on);b.textContent=on?'In your cart ✓':'Add to cart'});
+ try{localStorage.setItem('ss-cart',JSON.stringify(cart))}catch(e){}}
+document.getElementById('tiers').addEventListener('click',e=>{const ex=e.target.closest('.exi');if(ex){if(ex.dataset.w)openWeb(ex.dataset.n,ex.dataset.w,ex.dataset.d);else openPost(+ex.dataset.p);return}const tg=e.target.closest('.tog');if(tg){const r=tg.closest('.row'),o=r.classList.toggle('open');tg.setAttribute('aria-expanded',o)}
+ const ad=e.target.closest('.add');if(ad){const id=ad.dataset.a;cart=cart.includes(id)?cart.filter(x=>x!==id):[...cart,id];renderCart()}});
+document.getElementById('items').addEventListener('click',e=>{const r=e.target.closest('[data-r]');if(r){cart=cart.filter(x=>x!==r.dataset.r);renderCart()}});
+document.getElementById('co').addEventListener('click',()=>{document.getElementById('conote').textContent='Checkout is not connected yet. In the live version this button opens Stripe.'});
+renderCart();
+const rows=[['Posts a month','24','','36'],['Ads set up and run','','','✓'],['Instagram, Facebook, TikTok, YouTube Shorts','✓','','✓'],['Link in bio kept current','✓','','✓'],['Monthly results look','✓','','✓'],['New or refreshed website','','✓','✓'],['Website kept current','','','✓'],['Social, ads and website loop','','','✓'],['Direct support line with our team','','','✓']];
+document.getElementById('cmp').innerHTML='<tr><th>What you get</th><th>Social $450</th><th>Website $750</th><th>Growth $1,250</th></tr>'+rows.map(r=>'<tr>'+r.map((c,i)=>i?`<td class="${c?'y':''}">${c||'·'}</td>`:`<td>${c}</td>`).join('')+'</tr>').join('');
+const faq=[['Do I need to give you my passwords?','We connect to your pages safely during setup, together with you. We never ask for passwords in a text or email.'],['What if I do not have much content?','Phone photos and short clips are enough. After checkout we send you a short list of what to capture each week.'],['Can I approve posts before they go out?','Yes. Drafts come to you by email, and nothing goes live until you reply to approve.'],['Who answers my comments and DMs?','Your team does, so those conversations stay personal. We make sure the posts give people something worth replying to.'],['Is there a contract?','The monthly packages are month to month. Your service agreement spells out exactly what is included.'],['Do you make long YouTube videos?','Not in these packages. Long form lives in our monthly retainers.']];
+document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+/* phone: our real posts, playing; tap for the whole post */
+const gEl=document.getElementById('g');
+gEl.innerHTML=POSTS.map((p,i)=>`<button data-i="${i}" aria-label="Open ${p.a} post">${p.v?`<video src="p/${p.k}-t.mp4" poster="p/${p.k}.jpg" muted loop playsinline ${reduce?'':'autoplay'}></video><span class="pl"></span>`:`<img src="p/${p.k}-t.jpg" alt="">`}</button>`).join('');
+[...gEl.children].forEach((c,i)=>setTimeout(()=>c.classList.add('on'),reduce?0:600+i*180));
+const modal=document.getElementById('modal'),mm=document.getElementById('mm');let lastFocus=null;
+function openPost(i){const p=POSTS[i];lastFocus=document.activeElement;mm.innerHTML=p.v?`<video src="p/${p.k}.mp4" poster="p/${p.k}.jpg" controls playsinline autoplay></video>`:`<img src="p/${p.k}.jpg" alt="">`;
+ document.getElementById('ma').textContent=p.a;document.getElementById('mc').textContent=p.t;const ml=document.getElementById('ml');ml.style.display=p.u?'':'none';if(p.u){ml.href=p.u;ml.textContent=p.l}modal.classList.add('open');document.getElementById('mx').focus()}
+function openWeb(n,k,d){lastFocus=document.activeElement;mm.innerHTML=`<video src="w/${k}.mp4" poster="w/${k}.jpg" controls playsinline autoplay muted loop></video>`;document.getElementById('ma').textContent='Before and after';document.getElementById('mc').textContent=n+'. '+d;const ml=document.getElementById('ml');ml.style.display='';ml.href='https://swazisocials.com/portfolio/';ml.textContent='See the full portfolio';modal.classList.add('open');document.getElementById('mx').focus()}
+function closePost(){modal.classList.remove('open');mm.innerHTML='';if(lastFocus)lastFocus.focus()}
+gEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openPost(+b.dataset.i)});
+document.getElementById('mx').addEventListener('click',closePost);modal.addEventListener('click',e=>{if(e.target===modal)closePost()});addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closePost()});
+
+/* six steps light up as you scroll */
+const rail=tl.querySelector('.rail'),stepEls=[...tl.querySelectorAll('.step')];
+function upd(){const r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.6-r.top)/Math.max(1,r.height)));rail.style.setProperty('--w',(p*100)+'%');stepEls.forEach((s,i)=>s.classList.toggle('lit',p>=(i+.5)/stepEls.length))}
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+
+/* header glass + reveal */
+const hd=document.querySelector('header.site');const f=()=>{hd.classList.toggle('solid',scrollY>30);hd.classList.toggle('night',document.getElementById('garden').getBoundingClientRect().top<70)};addEventListener('scroll',f,{passive:true});f();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));setTimeout(()=>document.querySelectorAll('.hero .rv').forEach(el=>el.classList.add('in')),80);
+}</script></body></html>
