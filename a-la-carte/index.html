@@ -85,7 +85,7 @@ nav.main{display:flex;gap:22px;font-size:14px}nav.main a{text-decoration:none}na
 .card ul{padding-left:18px;margin:18px 0 24px;flex:1}.card li{margin:6px 0}.card .btn{justify-content:center}.card.top .btn-solid{background:#D8B46A;color:#13172A}.card.top .btn-solid:hover{background:var(--coral);color:#fff}
 .tiers .rv:nth-child(2){transition-delay:.12s}.tiers .rv:nth-child(3){transition-delay:.24s}
 table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:center}th:first-child,td:first-child{text-align:left}th{font-family:var(--pixel);font-weight:400;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--lagoon)}td.y{color:var(--lagoon);font-weight:500}.scroll{overflow-x:auto}
-.panel.dark{background:color-mix(in srgb,#1F2A3A 94%,transparent);color:#F1EEE8}.panel.dark .time{color:var(--ocean)}.panel.dark h2 em{color:var(--gold)}.panel.dark .lede{color:#C9C5BC}
+.panel.dark{background:color-mix(in srgb,#1F2A3A 94%,transparent);color:#F1EEE8}.panel.two{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}@media(max-width:820px){.panel.two{grid-template-columns:1fr}}.ba{position:relative;border:0;padding:0;border-radius:12px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:16/10;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);font:inherit;color:#fff;text-align:left}.ba video{width:100%;height:100%;object-fit:cover;display:block}.ba span{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:13px;letter-spacing:.02em}.ba span b{display:block;font-weight:500;color:var(--gold);text-transform:uppercase;font-size:11px;letter-spacing:.22em;margin-bottom:2px}.ba:hover{outline:2px solid var(--gold)}.agree{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:12px 0 10px;color:inherit;opacity:.9}.agree a{color:inherit;text-decoration:underline}.agree input{margin-top:3px}.paylinks{display:grid;gap:8px;margin-top:10px}.panel.dark .time{color:var(--ocean)}.panel.dark h2 em{color:var(--gold)}.panel.dark .lede{color:#C9C5BC}
 details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:500;font-size:17px;min-height:44px;display:flex;align-items:center;list-style:none}summary::after{content:"+";margin-left:auto;font-family:var(--display);font-size:28px;color:var(--lagoon);transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}details p{color:var(--muted);margin:4px 0 8px}
 .garden{background:#0B0D0E;color:#EDEBE6;padding:clamp(64px,9vw,110px) 0 60px;position:relative}.garden::before{content:"";position:absolute;inset:0 0 auto;height:140px;background:linear-gradient(transparent,#0B0D0E);transform:translateY(-100%);pointer-events:none}
 .garden .time{color:var(--ocean)}.quote{margin:16px 0 0;font-family:var(--display);font-style:italic;font-size:clamp(1.9rem,4.6vw,3.4rem);line-height:1.15;max-width:22ch}
@@ -126,17 +126,20 @@ details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointe
 <p class="lede rv">Three clear packages. Tap + to see what is inside and real examples of our work, then add to your cart. The monthly plans run month to month.</p>
 <div class="shop"><div class="list" id="tiers"></div>
 <aside class="cart rv" aria-live="polite"><p class="time"><i></i>Your cart</p><div id="items"></div><div class="tot" id="tot"></div>
-<button class="btn btn-solid co" id="co" disabled>Checkout</button><p class="small" id="conote">Secure checkout by Stripe. Link goes here once the Stripe products are set up.</p></aside></div>
+<button class="btn btn-solid co" id="co" disabled>Checkout</button><label class="agree"><input type="checkbox" id="agree"> <span>I agree to the <a href="/#terms" target="_blank" rel="noopener">Terms</a> and <a href="/#refund" target="_blank" rel="noopener">Refund policy</a>.</span></label><div class="paylinks" id="paylinks"></div><p class="small" id="conote">Secure checkout by Stripe.</p></aside></div>
 <h3 class="rv" style="font-size:2rem;margin-top:48px">Side by <em>side</em></h3>
 <div class="scroll rv"><table id="cmp"></table></div>
 <p class="lede rv" style="margin-top:22px">You are hiring Swazi Socials, led by Ashley Dawkins. Ashley or a member of her team does the day-to-day work with you.</p>
 </div></section>
 
-<section class="sheet" id="more"><div class="panel dark">
+<section class="sheet" id="more"><div class="panel dark two">
+<div>
 <p class="time rv"><i></i>5:00 PM · Need more?</p>
 <h2 class="rv">Bigger plans live in <em>our retainers</em></h2>
-<p class="lede rv">Long-form video, full brand management and a dedicated professional on your account are part of our monthly retainers.</p>
-<div class="actions rv"><a class="btn btn-solid" style="background:#EDEBE6;color:#111" href="/#offers">See our retainers</a></div>
+<p class="lede rv">Long-form video, full brand management and a dedicated professional on your account are part of our monthly retainers. Tell us about your brand and we will point you to the right fit.</p>
+<div class="actions rv"><a class="btn btn-solid" style="background:#EDEBE6;color:#111" href="/#contact">Talk to us about a retainer</a><a class="btn btn-line" style="color:#F1EEE8;border-color:rgba(241,238,232,.5)" href="/#offers">See the retainers</a></div>
+</div>
+<button class="ba rv" type="button" id="ba-sole" aria-label="Watch the Sole Folks before and after"><video src="w/sole-folks.mp4" poster="w/sole-folks.jpg" muted loop playsinline autoplay></video><span><b>Before and after</b>Sole Folks, Leimert Park. Tap to watch.</span></button>
 </div></section>
 
 <section class="sheet" id="questions"><div class="panel">
@@ -197,19 +200,25 @@ const tiers=[
 const exHTML=e=>{if(e.p!=null){const p=POSTS[e.p];return `<button class="exi" data-p="${e.p}"><div class="sw"><video src="p/${p.k}-t.mp4" poster="p/${p.k}.jpg" muted loop playsinline ${reduce?'':'autoplay'}></video></div><div><b>${p.a}</b><span>Tap to watch the post</span></div></button>`}
  return `<button class="exi web" data-w="${e.w}" data-n="${e.n}" data-d="${e.d}"><div class="sw"><video src="w/${e.w}.mp4" poster="w/${e.w}.jpg" muted loop playsinline ${reduce?'':'autoplay'}></video></div><div><b>${e.n}</b><span>${e.d} Tap to see the before and after.</span></div></button>`};
 document.getElementById('tiers').innerHTML=tiers.map(t=>`<div class="row rv${t.top?' top':''}" id="r-${t.id}"><div class="rhead"><button class="tog" aria-expanded="false" aria-label="Show what is inside ${t.n}" data-t="${t.id}">+</button><div><h3>${t.n}</h3><p class="who">${t.w}</p></div><div class="rp"><div class="price">$${t.p.toLocaleString()} <small>${t.u}</small></div><button class="btn btn-solid add" data-a="${t.id}">Add to cart</button></div></div><div class="rbody"><div><div class="rin"><div><p class="tagl">What is inside</p><ul>${t.l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><p class="tagl">Examples of our work</p><div class="ex">${t.ex.map(exHTML).join('')}</div></div></div></div></div></div>`).join('');
+// Stripe Payment Links: paste one link per package here. Leave empty until Stripe is set up.
+const STRIPE={social:'',web:'',growth:''};
 let cart=[];try{cart=JSON.parse(localStorage.getItem('ss-cart')||'[]').filter(id=>tiers.some(t=>t.id===id))}catch(e){}
 function renderCart(){const it=document.getElementById('items'),tot=document.getElementById('tot');
  if(!cart.length){it.innerHTML='<p class="empty">Nothing here yet. Add a package to get started.</p>';tot.innerHTML=''}
  else{it.innerHTML=cart.map(id=>{const t=tiers.find(x=>x.id===id);return `<div class="ci"><div>${t.n}<br><button data-r="${id}">Remove</button></div><div>$${t.p.toLocaleString()} <small>${t.u}</small></div></div>`}).join('');
   const m=cart.map(id=>tiers.find(t=>t.id===id)).filter(t=>t.u==='a month').reduce((a,t)=>a+t.p,0),o=cart.map(id=>tiers.find(t=>t.id===id)).filter(t=>t.u==='one time').reduce((a,t)=>a+t.p,0);
   tot.innerHTML=(m?`$${m.toLocaleString()} <small>a month</small>`:'')+(o?`$${o.toLocaleString()} <small>one time</small>`:'')}
- document.getElementById('co').disabled=!cart.length;
+ document.getElementById('co').disabled=!cart.length||!document.getElementById('agree').checked;document.getElementById('paylinks').innerHTML='';
  document.querySelectorAll('.add').forEach(b=>{const on=cart.includes(b.dataset.a);b.classList.toggle('in',on);b.textContent=on?'In your cart ✓':'Add to cart'});
  try{localStorage.setItem('ss-cart',JSON.stringify(cart))}catch(e){}}
 document.getElementById('tiers').addEventListener('click',e=>{const ex=e.target.closest('.exi');if(ex){if(ex.dataset.w)openWeb(ex.dataset.n,ex.dataset.w,ex.dataset.d);else openPost(+ex.dataset.p);return}const tg=e.target.closest('.tog');if(tg){const r=tg.closest('.row'),o=r.classList.toggle('open');tg.setAttribute('aria-expanded',o)}
  const ad=e.target.closest('.add');if(ad){const id=ad.dataset.a;cart=cart.includes(id)?cart.filter(x=>x!==id):[...cart,id];renderCart()}});
 document.getElementById('items').addEventListener('click',e=>{const r=e.target.closest('[data-r]');if(r){cart=cart.filter(x=>x!==r.dataset.r);renderCart()}});
-document.getElementById('co').addEventListener('click',()=>{document.getElementById('conote').textContent='Checkout is not connected yet. In the live version this button opens Stripe.'});
+document.getElementById('agree').addEventListener('change',renderCart);
+document.getElementById('co').addEventListener('click',()=>{const note=document.getElementById('conote'),pl=document.getElementById('paylinks');const miss=cart.filter(id=>!STRIPE[id]);
+ if(miss.length){note.textContent='Online checkout opens soon. Until then, email swazisocials@gmail.com with the package you want and we will send a secure payment link the same day.';return}
+ if(cart.length===1){window.location.href=STRIPE[cart[0]];return}
+ pl.innerHTML=cart.map(id=>{const t=tiers.find(x=>x.id===id);return `<a class="btn btn-solid" href="${STRIPE[id]}">Pay for ${t.n} · $${t.p.toLocaleString()}</a>`}).join('');note.textContent='Each package has its own secure Stripe checkout. Pay for them one at a time.'});
 renderCart();
 const rows=[['Posts a month','24','','36'],['Ads set up and run','','','✓'],['Instagram, Facebook, TikTok, YouTube Shorts','✓','','✓'],['Link in bio kept current','✓','','✓'],['Monthly results look','✓','','✓'],['New or refreshed website','','✓','✓'],['Website kept current','','','✓'],['Social, ads and website loop','','','✓'],['Direct support line with our team','','','✓']];
 document.getElementById('cmp').innerHTML='<tr><th>What you get</th><th>Social $450</th><th>Website $750</th><th>Growth $1,250</th></tr>'+rows.map(r=>'<tr>'+r.map((c,i)=>i?`<td class="${c?'y':''}">${c||'·'}</td>`:`<td>${c}</td>`).join('')+'</tr>').join('');
@@ -224,6 +233,7 @@ const modal=document.getElementById('modal'),mm=document.getElementById('mm');le
 function openPost(i){const p=POSTS[i];lastFocus=document.activeElement;mm.innerHTML=p.v?`<video src="p/${p.k}.mp4" poster="p/${p.k}.jpg" controls playsinline autoplay></video>`:`<img src="p/${p.k}.jpg" alt="">`;
  document.getElementById('ma').textContent=p.a;document.getElementById('mc').textContent=p.t;const ml=document.getElementById('ml');ml.style.display=p.u?'':'none';if(p.u){ml.href=p.u;ml.textContent=p.l}modal.classList.add('open');document.getElementById('mx').focus()}
 function openWeb(n,k,d){lastFocus=document.activeElement;mm.innerHTML=`<video src="w/${k}.mp4" poster="w/${k}.jpg" controls playsinline autoplay muted loop></video>`;document.getElementById('ma').textContent='Before and after';document.getElementById('mc').textContent=n+'. '+d;const ml=document.getElementById('ml');ml.style.display='';ml.href='https://swazisocials.com/portfolio/';ml.textContent='See the full portfolio';modal.classList.add('open');document.getElementById('mx').focus()}
+document.getElementById('ba-sole').addEventListener('click',()=>openWeb('Sole Folks','sole-folks','New store design for a Leimert Park co-op. Preview.'));
 function closePost(){modal.classList.remove('open');mm.innerHTML='';if(lastFocus)lastFocus.focus()}
 gEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openPost(+b.dataset.i)});
 document.getElementById('mx').addEventListener('click',closePost);modal.addEventListener('click',e=>{if(e.target===modal)closePost()});addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closePost()});
